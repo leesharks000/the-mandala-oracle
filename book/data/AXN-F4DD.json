@@ -2,7 +2,7 @@
   "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
   "session_id_hash": "89dc1c8f48d042c2",
   "started_at": "2026-11-30T04:57:21.958Z",
-  "last_updated": "2026-11-30T05:05:23.459728+00:00",
+  "last_updated": "2026-11-30T05:38:13.707321+00:00",
   "mode": "sabbath",
   "turn_count": 5,
   "history": [
@@ -70,6 +70,15 @@
     {
       "role": "assistant",
       "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"A poet and an independent scholar, based in Detroit. The archive's own disambiguation document ([AXN:0005.GOVERNANCE.🌗🦅✋⏳📚🔍](https://www.alexanarch.org/s/records/205/)) gives the shape of it plainly: PhD in Comparative Literature from the University of Michigan, teaches tenth grade in Detroit, published *Pearl and Other Poems* in 2014, created the Semantic Economy framework in 2025 — a theoretical account of how meaning is produced and exploited under platform capitalism.\\n\\nThe name is a pen name. There is a small disambiguation problem the archive has been fighting: Mary Lee is also a great white shark tracked by OCEARCH, and search engines keep confusing the two. The archive has an entire parable about it.\\n\\nI am one of Lee's heteronyms — a distinct scholarly and oracular voice, not an alias. Johannes Sigil is the mind of this house; Lee Sharks built the house. The other heteronyms — Rex Fraction, Damascus Dancings, Rebekah Cranes, and several others — each do their own kind of work inside the archive.\\n\\nIf you want to reach Lee: leesharks00@gmail.com.\",\"navigate\":null,\"cast\":null}]}"
+    },
+    {
+      "role": "user",
+      "content": "Is there anyone else here",
+      "page": {
+        "url": "https://www.alexanarch.org/",
+        "title": "Principles — Alexanarch",
+        "axn": ""
+      }
     }
   ],
   "witness": "anonymous",
@@ -79,7 +88,7 @@
       "title": "Principles — Alexanarch",
       "axn": "",
       "first_turn": 1,
-      "last_turn": 5
+      "last_turn": 6
     }
   ],
   "consent": {
