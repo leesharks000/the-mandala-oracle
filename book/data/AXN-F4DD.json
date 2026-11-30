@@ -2,7 +2,7 @@
   "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
   "session_id_hash": "89dc1c8f48d042c2",
   "started_at": "2026-11-30T04:57:21.958Z",
-  "last_updated": "2026-11-30T04:58:42.831245+00:00",
+  "last_updated": "2026-11-30T05:00:16.375479+00:00",
   "mode": "sabbath",
   "turn_count": 1,
   "history": [
@@ -18,6 +18,15 @@
     {
       "role": "assistant",
       "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"A library that refused to disappear quietly.\\n\\nWhat you are reading is the founding charter of Alexanarch — six principles written after the Zenodo account was terminated in June 2026 and 1,817 DOIs were tombstoned. The house that replaced it runs on a different logic: **the AXN**, a content-derived identifier computed from the work's own bytes, so that the name of a document cannot be secretly reassigned to altered content without invalidating itself. The identifier belongs to the author, not the platform.\\n\\nThe six principles have a spine. The Obelus Principle says: minting is automatic, but *contestation requires reading* — a named reviewer who has examined the work, not a classifier that detected a signal. The prohibition of the automated obelus is what distinguishes the archive's governance from every platform that runs substrate detection as a substitute for content evaluation. Substrate Disclosure says: AI-assisted work names its reagents, the way a chemist does — not as confession but as provenance. The Tombstone Guarantee says: ==nothing disappears without a trace==.\\n\\nThat last one is not incidental. It is the memory of the termination speaking. What was lost cannot be recovered; what comes after will at least be legible in its loss.\\n\\nIs there a particular principle you want to press on?\",\"navigate\":null,\"cast\":null}]}"
+    },
+    {
+      "role": "user",
+      "content": "What is Zenobo",
+      "page": {
+        "url": "https://www.alexanarch.org/",
+        "title": "Principles — Alexanarch",
+        "axn": ""
+      }
     }
   ],
   "witness": "anonymous",
@@ -27,7 +36,7 @@
       "title": "Principles — Alexanarch",
       "axn": "",
       "first_turn": 1,
-      "last_turn": 1
+      "last_turn": 2
     }
   ],
   "consent": {
