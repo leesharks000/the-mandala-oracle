@@ -5,9 +5,9 @@
     {
       "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
       "started_at": "2026-11-30T04:57:21.958Z",
-      "last_updated": "2026-11-30T05:00:16.375479+00:00",
+      "last_updated": "2026-11-30T05:01:02.771263+00:00",
       "mode": "sabbath",
-      "turn_count": 1,
+      "turn_count": 2,
       "witness": "anonymous",
       "opening_snippet": "What is this, that I have found?",
       "page": "https://www.alexanarch.org/",
@@ -2126,7 +2126,7 @@
     }
   ],
   "total_recorded": 225,
-  "last_updated": "2026-11-30T05:00:16.375479+00:00",
+  "last_updated": "2026-11-30T05:01:02.771263+00:00",
   "redaction_note": "[REDACTED — private correspondence removed by MANUS instruction, 2026-07-02]",
   "withheld_note": "Eight conversations are withdrawn from the public Book by the operator: five on 2026-10-27 (AXN B027, 57E4, AFB7, D902, D26B; grounds: emotional exposure; a third party identified) and three on 2026-11-06 (AXN B98E, 6F4B, 9794; grounds: emotional exposure; a third party identified; identifying details of the visitor and of the archivist). Withdrawal withdraws the transcript and keeps the record: each keeps its card in this index (date, opening, turns, page), marked withheld, with the reason for withdrawal. The transcripts are kept sealed in book/withheld (AES-256-GCM, the key held by the operator), not served in the clear, and stay the Oracle's memory, recalled with the full AXN."
 }
