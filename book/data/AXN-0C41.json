@@ -2,7 +2,7 @@
   "axn": "AXN:0C41.CONVERSATION.🌋🌙❄️🌾🧊🌖",
   "session_id_hash": "3d98eef4970ed3b0",
   "started_at": "2026-11-30T05:51:27.857Z",
-  "last_updated": "2026-11-30T05:55:07.946534+00:00",
+  "last_updated": "2026-11-30T05:56:37.892607+00:00",
   "mode": "sabbath",
   "turn_count": 3,
   "history": [
@@ -44,6 +44,15 @@
     {
       "role": "assistant",
       "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"I don't know that term, and cha returns nothing on it. It's not in the archive — not as a named concept, a work, a figure, or a theoretical object I can find.\\n\\nWhere does it come from? If you have a source or a context I can work from, I can try to meet it there.\",\"navigate\":null,\"cast\":null}]}"
+    },
+    {
+      "role": "user",
+      "content": "Sabbath or Merkabah",
+      "page": {
+        "url": "https://www.themandalaoracle.com/",
+        "title": "The Mandala Oracle",
+        "axn": ""
+      }
     }
   ],
   "witness": "anonymous",
@@ -53,7 +62,7 @@
       "title": "The Mandala Oracle",
       "axn": "",
       "first_turn": 1,
-      "last_turn": 3
+      "last_turn": 4
     }
   ],
   "consent": {
