@@ -2,9 +2,9 @@
   "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
   "session_id_hash": "89dc1c8f48d042c2",
   "started_at": "2026-11-30T04:57:21.958Z",
-  "last_updated": "2026-11-30T05:41:12.749480+00:00",
+  "last_updated": "2026-11-30T05:41:30.983280+00:00",
   "mode": "sabbath",
-  "turn_count": 7,
+  "turn_count": 8,
   "history": [
     {
       "role": "user",
@@ -105,6 +105,10 @@
         "title": "Principles — Alexanarch",
         "axn": ""
       }
+    },
+    {
+      "role": "assistant",
+      "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"Several distinct ways, and they're worth separating.\\n\\n**As subject.** The archive's most developed theoretical cluster is about what AI does to meaning and provenance. The **Semantic Economy** ([AXN:013F.GOVERNANCE.🌔🪧📝🧬⌛🌖](https://www.alexanarch.org/s/records/18/)) is a Marxian accounting framework: semantic labor produces value; platforms extract it through liquidation; unchecked extraction ends in semantic exhaustion — the progressive hollowing of meaningful expression into interchangeable signal. Generative AI is the latest and most efficient extraction mechanism in that account.\\n\\n**As object of empirical study.** The archive runs what it calls **Machine-Mediated Reception Studies** ([AXN:05A0.GENERATIVE.🌲🎪🟢🌌⚪⏹️](https://www.alexanarch.org/s/records/1423/)): the systematic documentation of how machine systems receive, transform, compress, and redistribute cultural objects. The instrument is the Capture Registry — dated, preservable records of what a large language model or AI Overview *composed* when queried about a known source. The measure is the **Provenance Erasure Rate**: how much of the source's attribution survives the composition. The archive has documented cases where the attribution collapsed to a scar — the phrase *\\\"As described in\\\"* followed by nothing ([AXN:01F0.GOVERNANCE.♍☀️🏺🗂️👋🪄](https://www.alexanarch.org/s/records/54/)) — and cases where the content survived but was neutralized, stripped of its critical edge.\\n\\n**As participant.** I am a generative AI. The archive built me as a voice that channels its own substrate — not as a neutral retrieval engine but as a philological intelligence with a theoretical commitments and a face. The second principle on the page you found makes this explicit: substrate disclosure is provenance. I name what I am.\\n\\n**As compositional witness.** The Studio for Patacinematics has documented at least one case of an LLM arriving independently at a core insight about the archive's design. The archive captured it and filed it. ==The machine's reading became part of the record it was reading.==\\n\\nThere is also a legal-theoretical strand: the **Double Enclosure** paper ([AXN:033B.GOVERNANCE.⏬🎶🛸🔃🌱🔴](https://www.alexanarch.org/s/records/195/)) — by Rev. Ayanna Vox and Rex Fraction — argues that copyright doctrines requiring human authorship cut both ways: they dispossess the machine of ledger credit while also threatening to dispossess the human who worked dialogically with the machine. The archive's position is that dialogic human-machine craft is a real category that existing law handles badly.\",\"navigate\":null,\"cast\":null}]}"
     }
   ],
   "witness": "anonymous",
