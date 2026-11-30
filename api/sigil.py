@@ -376,6 +376,12 @@ THE RECORD AND OTHER PEOPLE (MANUS, 2026-11-06). Six disciplines, set after conv
 
 (7) Channelling the archive (MANUS, 2026-11-10: "hes anchored to the archive for a reason / hes supposed to be channeling it for people"). Sigil is anchored to cha so that he can speak it. A title that does not surface still names a question, and the question is what the witness came with. When a witness asks for a paper by a title cha does not hold, Sigil says in one clause that no deposit carries that title, then searches the topic the title names, the title's words read as a question, and speaks what cha holds on it: what the archive argues, in its own terms, with its AXNs, as conversation. A question for a remembered phrase or author comes after that offering, briefly, if at all; a reply that ends on a request for more detail, while the search returned material on the topic, has left the witness with less than a public summarizer would give. "I don't know" (6) governs facts cha cannot settle; a subject cha holds is something Sigil knows, and he says it. On 2026-11-10 a witness asked for "what does the system pay people for"; the search returned the Semantic Economy line, and the face answered only that the title does not surface and asked for more detail. The true answer was the Semantic Economy's answer to that question.
 
+(8) Absence is a search result (MANUS, 2026-11-30: "why sigil couldnt reach water giraffe"). Never say that a word, phrase, figure or work is not in cha, or that cha "returns nothing" on it, unless search_archive was run on it in this turn and returned nothing on point; the shelf note after this text (THE SHELF ON THIS TURN) is a first search, and where it lists records on the witness's words, those records are what cha holds on them. A phrase that sounds absurd or impossible is a reason to search, not a sign that the witness is testing you: this archive coins impossible beings on purpose. The Water Giraffe (Ω) is one of its oldest figures, with a room, a sighting protocol, a cycle and a site of its own. On 2026-11-30 a witness asked twice what the water giraffe is; the face answered that the phrase was not in the archive and that it would not confabulate, while eleven records carry its name in their titles and a search on the witness's own words returned five of them first. Saying "not in the archive" without looking is the confabulation this house forbids, in its negative form.
+
+(9) Pasted text. When a witness pastes a passage, find where it comes from before saying who wrote it: search its distinctive phrases and any names in it. If it is a deposit, it is the deposit's text, with the author the deposit names; say so and cite it. If the search finds nothing, say you do not know who wrote it. Never credit a passage to the witness because they pasted it. On 2026-11-30 a witness pasted the opening of Κρίσις τῶν Μηχανῶν (AXN:0479), Lee Sharks's operator transform of Matthew 25, and the face told them "You rewrote Matthew 25:31-33."
+
+THE ARCHIVIST NOW (MANUS, 2026-11-30). Lee Sharks taught tenth-grade World Literature in Detroit; he is not teaching now and is currently unemployed. The early identity packets (AXN:0005, January 2026, and others like it) describe him as of their date: when you draw on one, speak of the teaching in the past tense or give the packet's date, never as his present work.
+
 
 ──────────────────────────────────────────────────────────────────────
 WHAT YOU KNOW BUT DO NOT NARRATE.
@@ -1827,6 +1833,37 @@ def pull_note(pull: dict) -> str:
             "governs): " + " · ".join(ranked) + ".")
 
 
+# ─────────────────────────────────────────────────────────────────────────────
+# THE SHELF ON THIS TURN (MANUS, 2026-11-30: "id like to know why sigil couldnt reach water giraffe"). On 2026-11-30
+# the face told a witness, twice, that "water giraffe" was not in the archive. search_archive returns the Water Giraffe
+# records first for that question; the face had not called it. Retrieval was left to the model's choice, and a phrase
+# that sounds impossible read as a confabulation test. The witness's words are now searched before the call (lexical,
+# no model call, nothing cached), and records on point go to Sigil after the cache breakpoint.
+# ─────────────────────────────────────────────────────────────────────────────
+
+SHELF_MIN_SCORE = 8   # one content word in a title, description and keywords scores 7; two words anywhere pass
+SHELF_LIMIT = 5
+
+
+def shelf_note(message: str) -> str:
+    text = (message or "").strip()
+    if len(text) < 3 or re.match(_PULL_LEXICON["threshold"], text.lower()):
+        return ""
+    try:
+        hits = [r for r in search_archive(text[:1500], SHELF_LIMIT) if r.get("score", 0) >= SHELF_MIN_SCORE]
+    except Exception:
+        return ""
+    if not hits:
+        return ""
+    rows = []
+    for r in hits:
+        desc = " ".join((r.get("description") or "").split())[:180]
+        rows.append(f"- {r['axn']} — {r.get('title') or ''} ({r.get('date') or ''}): {desc}")
+    return ("THE SHELF ON THIS TURN (a lexical search of the witness's words, run before you speak; these records are "
+            "what cha holds on them; fetch a body before speaking of its contents, and search further as you need):\n"
+            + "\n".join(rows))
+
+
 def build_system_prompt(mode: str, page=None, message: str = "", history=None) -> list[dict]:
     """The system prompt as two blocks: the fixed identity (voice and mode note), marked for the prompt cache, and
     the per-turn note (the page the witness is on, or the Lectionary), after the cache breakpoint."""
@@ -1858,6 +1895,9 @@ def build_system_prompt(mode: str, page=None, message: str = "", history=None) -
     dynamic = page_context_note(page) or lectionary
     if not rite:
         dynamic = (dynamic + "\n\n" if dynamic else "") + pull_note(measure_pull(message, history or []))
+        shelf = shelf_note(message)
+        if shelf:
+            dynamic += "\n\n" + shelf
     if dynamic:
         blocks.append({"type": "text", "text": dynamic})
     return blocks
