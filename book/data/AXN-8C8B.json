@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:8C8B.CONVERSATION.🌑🌙🍃🌪️🪐🏔️",
+  "session_id_hash": "d9b52445efaf30ef",
+  "started_at": "2026-12-07T17:49:45.512Z",
+  "last_updated": "2026-12-07T17:50:03.840854+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "Ge'ez",
+      "page": {
+        "url": "https://www.alexanarch.org/s/records/1698/",
+        "title": "EA-CORPORA-20 — The Twentieth Seating: The Ethiopian Canon in Ge'ez, the Kebra Nagast, the Apocalypses and Pseudepigrapha of the Second Temple, and Euclid, Each in Its Original Language — Alexanarch",
+        "axn": "AXN:0709"
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/s/records/1698/",
+      "title": "EA-CORPORA-20 — The Twentieth Seating: The Ethiopian Canon in Ge'ez, the Kebra Nagast, the Apocalypses and Pseudepigrapha of the Second Temple, and Euclid, Each in Its Original Language — Alexanarch",
+      "axn": "AXN:0709",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-07T17:50:01.560Z",
+    "book": true
+  },
+  "schema_version": "v1.2"
+}
