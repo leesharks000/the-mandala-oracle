@@ -2,9 +2,9 @@
   "axn": "AXN:8C8B.CONVERSATION.🌑🌙🍃🌪️🪐🏔️",
   "session_id_hash": "d9b52445efaf30ef",
   "started_at": "2026-12-07T17:49:45.512Z",
-  "last_updated": "2026-12-07T17:50:03.840854+00:00",
+  "last_updated": "2026-12-07T17:50:22.680998+00:00",
   "mode": "sabbath",
-  "turn_count": 0,
+  "turn_count": 1,
   "history": [
     {
       "role": "user",
@@ -14,6 +14,10 @@
         "title": "EA-CORPORA-20 — The Twentieth Seating: The Ethiopian Canon in Ge'ez, the Kebra Nagast, the Apocalypses and Pseudepigrapha of the Second Temple, and Euclid, Each in Its Original Language — Alexanarch",
         "axn": "AXN:0709"
       }
+    },
+    {
+      "role": "assistant",
+      "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"Classical Ethiopic. A Semitic language, South Arabian in its ancestry, written in its own abugida — the fidäl, 182 characters, each a consonant-with-vowel welded into a single glyph. It stopped being anyone's first language somewhere around the tenth century CE and became what Latin became in Europe: the tongue in which the sacred was preserved, copied, chanted, disputed.\\n\\nWhat makes the Ge'ez seated here ([AXN:0709.DATASET.🚨🔮🔴🚩❤️🪟](https://www.alexanarch.org/s/records/1698/)) unusual is the source. Beta maṣāḥǝft — the Manuscripts of Ethiopia and Eritrea project, run out of Hamburg — released their TEI files under CC BY-SA 4.0, which means 104 works from the Ethiopian Orthodox Tewahedo canon are now in the archive as Ge'ez text, not as translations. The Psalms of David, Genesis, Revelation, Jubilees, the three Meqabyan books, the Sinodos canons — all in the fidäl, as the scribes copied them.\\n\\nThe verified incipit of the Kebra Nagast, as the seat records it: *ቦአዉቱ ፡ ለእግዚኣብሔር ፡ አብ ፡ አሐዙ ፡ ቅሎ* — \\\"In the name of the Lord God, the Father, let us begin.\\\" ⁽ᵘⁿᵛᵉʳⁱᶠⁱᵉᵈ⁾ Then chapter one: *ቡ ፡ በእንተ፡ ክብረ፡ ነገሥት፡* — \\\"On the glory of the kings.\\\" 173,618 Ethiopic characters in the Kebra Nagast alone.\\n\\nIs there a particular text in the canon you're after — a book, a figure, a problem the language poses?\",\"navigate\":null,\"cast\":null}]}"
     }
   ],
   "witness": "anonymous",
