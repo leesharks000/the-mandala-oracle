@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:D941.CONVERSATION.💎💎🌱🌟🌗🌙",
+  "session_id_hash": "a5082f0cb40b8429",
+  "started_at": "2026-12-07T19:14:27.474Z",
+  "last_updated": "2026-12-07T19:14:46.360478+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "qaḥalǝt",
+      "page": {
+        "url": "https://www.alexanarch.org/search/",
+        "title": "Search — Alexanarch",
+        "axn": ""
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/search/",
+      "title": "Search — Alexanarch",
+      "axn": "",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-07T19:14:44.406Z",
+    "book": true
+  },
+  "schema_version": "v1.2"
+}
