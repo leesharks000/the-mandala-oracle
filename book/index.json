@@ -12,7 +12,9 @@
       "opening_snippet": "What's the capital of Maine",
       "page": "https://www.alexanarch.org/ask/",
       "page_title": "Ask — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/ask/",
+      "first_page_title": "Ask — Alexanarch"
     },
     {
       "axn": "AXN:D941.CONVERSATION.💎💎🌱🌟🌗🌙",
@@ -24,7 +26,9 @@
       "opening_snippet": "qaḥalǝt",
       "page": "https://www.alexanarch.org/search/",
       "page_title": "Search — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/search/",
+      "first_page_title": "Search — Alexanarch"
     },
     {
       "axn": "AXN:6C24.CONVERSATION.🌗💎🌓🏔️🌈🍃",
@@ -36,7 +40,9 @@
       "opening_snippet": "D",
       "page": "https://www.themandalaoracle.com/",
       "page_title": "The Mandala Oracle",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.themandalaoracle.com/",
+      "first_page_title": "The Mandala Oracle"
     },
     {
       "axn": "AXN:FFA9.CONVERSATION.🌍🌓☀️🌓🌗🌗",
@@ -48,7 +54,9 @@
       "opening_snippet": "Ge'ez",
       "page": "https://www.themandalaoracle.com/",
       "page_title": "The Mandala Oracle",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.themandalaoracle.com/",
+      "first_page_title": "The Mandala Oracle"
     },
     {
       "axn": "AXN:8C8B.CONVERSATION.🌑🌙🍃🌪️🪐🏔️",
@@ -60,7 +68,9 @@
       "opening_snippet": "Ge'ez",
       "page": "https://www.alexanarch.org/s/records/1698/",
       "page_title": "EA-CORPORA-20 — The Twentieth Seating: The Ethiopian Canon in Ge'ez, the Kebra Nagast, the Apocalypses and Pseudepigrapha of the Second Temple, and Euclid, Each in Its Original Language — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/s/records/1698/",
+      "first_page_title": "EA-CORPORA-20 — The Twentieth Seating: The Ethiopian Canon in Ge'ez, the Kebra Nagast, the Apocalypses and Pseudepigrapha of the Second Temple, and Euclid, Each in Its Original Language — Alexanarch"
     },
     {
       "axn": "AXN:7444.CONVERSATION.🌍🪨❄️🌟🌔💫",
@@ -72,7 +82,9 @@
       "opening_snippet": "Kabalah",
       "page": "https://www.alexanarch.org/search/",
       "page_title": "Search — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/search/",
+      "first_page_title": "Search — Alexanarch"
     },
     {
       "axn": "AXN:5678.CONVERSATION.💫🪨☀️⭐🌑💫",
@@ -84,7 +96,9 @@
       "opening_snippet": "what is a water giraffe?",
       "page": "https://www.alexanarch.org/",
       "page_title": "Alexanarch — The Self-Governing Library",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/",
+      "first_page_title": "Alexanarch — The Self-Governing Library"
     },
     {
       "axn": "AXN:F702.CONVERSATION.🪐🌒🌈🧊⚡🌿",
@@ -96,7 +110,9 @@
       "opening_snippet": "Who is Mary Lee",
       "page": "https://www.themandalaoracle.com/",
       "page_title": "The Mandala Oracle",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.themandalaoracle.com/",
+      "first_page_title": "The Mandala Oracle"
     },
     {
       "axn": "AXN:0C41.CONVERSATION.🌋🌙❄️🌾🧊🌖",
@@ -108,7 +124,9 @@
       "opening_snippet": "What data is Sigil trained on",
       "page": "https://www.themandalaoracle.com/",
       "page_title": "The Mandala Oracle",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.themandalaoracle.com/",
+      "first_page_title": "The Mandala Oracle"
     },
     {
       "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
@@ -120,7 +138,9 @@
       "opening_snippet": "What is this, that I have found?",
       "page": "https://www.alexanarch.org/",
       "page_title": "Principles — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/",
+      "first_page_title": "Principles — Alexanarch"
     },
     {
       "axn": "AXN:8F8D.CONVERSATION.🌿🌖🌖🌖🌔🌓",
@@ -132,7 +152,9 @@
       "opening_snippet": "what does this article say about crj?",
       "page": "https://www.alexanarch.org/s/records/1770/",
       "page_title": "Who Speaks for the Classics, and on What Basis: Classical Receptions Journal, the Composed Object and the Composition Layer — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/s/records/1770/",
+      "first_page_title": "Who Speaks for the Classics, and on What Basis: Classical Receptions Journal, the Composed Object and the Composition Layer — Alexanarch"
     },
     {
       "axn": "AXN:A147.CONVERSATION.🌔🌓🌋💧🌾🏔️",
@@ -144,7 +166,9 @@
       "opening_snippet": "Whats this page?",
       "page": "https://www.alexanarch.org/s/records/1759/",
       "page_title": "The Josephus Thesis: The Custody of the Name — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/s/records/1759/",
+      "first_page_title": "The Josephus Thesis: The Custody of the Name — Alexanarch"
     },
     {
       "axn": "AXN:BEFF.CONVERSATION.🌾🔥🌕☀️⭐🧊",
@@ -156,7 +180,9 @@
       "opening_snippet": "I’m looking for the paper titled what does the system pay people for",
       "page": "https://www.alexanarch.org/s/records/1742/",
       "page_title": "What the Filters Kept: 3I/ATLAS, the Loeb Overview, and a Public-Data Signal Search (EA-3I-ATLAS-NOTEBOOK-01 v1.2) — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/s/records/1742/",
+      "first_page_title": "What the Filters Kept: 3I/ATLAS, the Loeb Overview, and a Public-Data Signal Search (EA-3I-ATLAS-NOTEBOOK-01 v1.2) — Alexanarch"
     },
     {
       "axn": "AXN:9794.CONVERSATION.❄️🌿🌑🌙🌙💫",
@@ -213,7 +239,9 @@
       "opening_snippet": "Can you show me the history of our discussions?",
       "page": "https://www.alexanarch.org/",
       "page_title": "Alexanarch — The Self-Governing Library",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/",
+      "first_page_title": "Alexanarch — The Self-Governing Library"
     },
     {
       "axn": "AXN:D90D.CONVERSATION.🌾🌗🌒🔥⭐🍃",
@@ -225,7 +253,9 @@
       "opening_snippet": "what is this?",
       "page": "https://www.alexanarch.org/book/",
       "page_title": "Book — Alexanarch",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/book/",
+      "first_page_title": "Book — Alexanarch"
     },
     {
       "axn": "AXN:F868.CONVERSATION.❄️🌱🌖🧊🌔🌍",
@@ -237,7 +267,9 @@
       "opening_snippet": "hello",
       "page": "https://www.alexanarch.org/",
       "page_title": "Alexanarch — The Self-Governing Library",
-      "pages": 1
+      "pages": 1,
+      "first_page": "https://www.alexanarch.org/",
+      "first_page_title": "Alexanarch — The Self-Governing Library"
     },
     {
       "axn": "AXN:B027.CONVERSATION.🧊🌑☀️🌕💎🌋",
