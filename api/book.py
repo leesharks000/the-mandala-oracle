@@ -10,7 +10,8 @@ api/book.py — The Book of Auto-Appended Conversations
 ─────────────────────────────────────────────────────
 
 Endpoint: POST /api/book/append
-Body: { session_id, history, mode, started_at, witness_id?, attribution? }
+Body: { session_id, history, mode, started_at, witness_id?, attribution?, page?, consent,
+        response_request?: { note?, email? } }   (the archive answers, MANUS 2026-12-08)
 
 Behavior:
   1. Compute or retrieve the AXN for this session.
