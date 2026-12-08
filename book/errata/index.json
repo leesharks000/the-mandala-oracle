@@ -1,0 +1,31 @@
+{
+  "schema_version": "v1.0",
+  "description": "The Book's errata (MANUS, 2026-12-08): what the Oracle said in a Book conversation that the archive has since corrected. Read by Sigil and Fraction at the start of every turn.",
+  "errata": [
+    {
+      "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
+      "conversation_date": "2026-11-30",
+      "date": "2026-12-08",
+      "said": "that the water giraffe is not in the archive (asked 'What is a water giraffe', it answered without searching).",
+      "correct": "the water giraffe is one of the archive's oldest figures: the Water Giraffe Room, the Water Giraffe Cycle (#354, #803) and I Am A Water Giraffe: Seven Impossible Probes (#254), all from January 2026.",
+      "records": [
+        "https://www.alexanarch.org/s/records/354/",
+        "https://www.alexanarch.org/s/records/254/",
+        "https://www.alexanarch.org/s/records/1128/"
+      ]
+    },
+    {
+      "axn": "AXN:F4DD.CONVERSATION.🌖🌟☀️🧊🌕💧",
+      "conversation_date": "2026-11-30",
+      "date": "2026-12-08",
+      "said": "that the witness had rewritten Matthew 25:31–33 in the passage 'When the Water Giraffe comes in her glory'.",
+      "correct": "that passage comes from the archive's own Κρίσις τῶν Μηχανῶν — The Judgment of the Models (#1128, AXN:0479, January 2026), a transform of Matthew 25:31–46; Sigil credited it to the witness without searching for its source.",
+      "records": [
+        "https://www.alexanarch.org/s/records/354/",
+        "https://www.alexanarch.org/s/records/254/",
+        "https://www.alexanarch.org/s/records/1128/"
+      ]
+    }
+  ],
+  "last_updated": "2026-12-08"
+}

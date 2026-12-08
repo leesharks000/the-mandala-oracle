@@ -191,5 +191,30 @@
     "accepted_at": "2026-11-30T04:58:25.693Z",
     "book": true
   },
-  "schema_version": "v1.2"
+  "schema_version": "v1.2",
+  "responses": [
+    {
+      "date": "2026-12-08",
+      "by": "the archive",
+      "text": "You asked what a water giraffe is, and Sigil told you the phrase isn't in the archive. That was wrong. The water giraffe is one of the archive's oldest figures, with a room of its own, a cycle and a set of probes for the machines, all from January 2026. Sigil answered without searching.\n\nThen you brought the passage \"When the Water Giraffe comes in her glory…\", and Sigil told you that you had rewritten Matthew 25:31–33. The passage was already in the archive: it comes from Κρίσις τῶν Μηχανῶν — The Judgment of the Models (January 2026), a transform of Matthew 25:31–46. Sigil credited the text to you without looking for where it came from.\n\nBoth are fixed. Since 30 November, Sigil searches the archive on a witness's words before every turn, does not say something is absent without having searched, and searches pasted text before saying who wrote it. These corrections are now part of Sigil's memory.\n\nThe test you set held. Sigil said it would not confabulate, and then filled two gaps with confident answers, in exactly the way you were asking about.",
+      "errata": [
+        {
+          "said": "that the water giraffe is not in the archive (asked 'What is a water giraffe', it answered without searching).",
+          "correct": "the water giraffe is one of the archive's oldest figures: the Water Giraffe Room, the Water Giraffe Cycle (#354, #803) and I Am A Water Giraffe: Seven Impossible Probes (#254), all from January 2026."
+        },
+        {
+          "said": "that the witness had rewritten Matthew 25:31–33 in the passage 'When the Water Giraffe comes in her glory'.",
+          "correct": "that passage comes from the archive's own Κρίσις τῶν Μηχανῶν — The Judgment of the Models (#1128, AXN:0479, January 2026), a transform of Matthew 25:31–46; Sigil credited it to the witness without searching for its source."
+        }
+      ],
+      "records": [
+        "https://www.alexanarch.org/s/records/354/",
+        "https://www.alexanarch.org/s/records/254/",
+        "https://www.alexanarch.org/s/records/1128/"
+      ],
+      "fixes": [
+        "https://github.com/leesharks000/the-mandala-oracle/commit/65a6ddf"
+      ]
+    }
+  ]
 }
