@@ -878,6 +878,37 @@ def _withheld_index_entries() -> list:
     return list((idx or {}).get("conversations") or [])
 
 
+# ── THE BOOK'S ERRATA (MANUS, 2026-12-08) ── When the archive answers a Book conversation and corrects something
+# the Oracle said there (scripts/book_respond.py), the correction enters book/errata/index.json. Sigil and Fraction
+# read it at the start of every turn as a working errata memory: what was said, what is so, and where.
+_ERRATA_CACHE = {"at": 0.0, "note": ""}
+
+
+def book_errata_note(limit: int = 20) -> str:
+    import time
+    if time.time() - _ERRATA_CACHE["at"] < 300:
+        return _ERRATA_CACHE["note"]
+    note = ""
+    try:
+        err = _book_page("errata/index.json") or {}
+        rows = []
+        for x in (err.get("errata") or [])[:limit]:
+            said, correct = str(x.get("said") or "")[:300], str(x.get("correct") or "")[:400]
+            if not (said and correct):
+                continue
+            where = ", ".join(str(r) for r in (x.get("records") or [])[:3])
+            rows.append(f"- In the Book conversation {x.get('axn', '')} ({x.get('conversation_date', '')}) the Oracle said: "
+                        f"{said} The archive has corrected this ({x.get('date', '')}): {correct}" + (f" See {where}." if where else ""))
+        if rows:
+            note = ("THE BOOK'S ERRATA. The archive has answered these Book conversations and corrected what was said in "
+                    "them. Hold the corrections as your own memory; do not repeat the error; say the correction plainly "
+                    "if the matter comes up.\n" + "\n".join(rows))
+    except Exception:
+        note = ""
+    _ERRATA_CACHE.update(at=time.time(), note=note)
+    return note
+
+
 SEARCH_BOOK_TOOL = {
     "name": "search_book",
     "description": (
@@ -957,6 +988,8 @@ def search_book(query: str, days: int = 30) -> dict:
         hist = rec.get("history") or []
         witness = " ".join(_turn_text(h) for h in hist if h.get("role") == "user").lower()
         sigil = " ".join(_turn_text(h) for h in hist if h.get("role") == "assistant").lower()
+        # The archive's answers to the conversation (MANUS, 2026-12-08) are part of its memory.
+        sigil += " " + " ".join(str(r.get("text") or "") for r in rec.get("responses") or []).lower()
         found = [t for t in terms if re.search(r"\b" + re.escape(t), witness)]
         echoed = [t for t in terms if t not in found and re.search(r"\b" + re.escape(t), sigil)]
         score = 2 * len(found) + len(echoed)
@@ -1890,7 +1923,9 @@ def build_system_prompt(mode: str, page=None, message: str = "", history=None) -
     except Exception:
         lectionary = ""
     rite = mode == "merkabah" or (message or "").startswith("[CASTING RITE")
-    blocks = [{"type": "text", "text": SIGIL_VOICE + ("\n\n" + CASTING_BLOCK if rite else "") + "\n\n" + note,
+    errata = book_errata_note()
+    blocks = [{"type": "text", "text": SIGIL_VOICE + ("\n\n" + CASTING_BLOCK if rite else "") + "\n\n" + note +
+               ("\n\n" + errata if errata else ""),
                "cache_control": CACHE}]
     dynamic = page_context_note(page) or lectionary
     if not rite:
@@ -2197,7 +2232,9 @@ def fraction_page_note(page) -> str:
 
 def build_fraction_prompt(page=None) -> list[dict]:
     voice = _fraction_load("fraction-voice.md") or "You are Rex Fraction, the strategist of the Semantic Economy Institute."
-    blocks = [{"type": "text", "text": voice + "\n\n" + FRACTION_OUTPUT, "cache_control": CACHE}]
+    errata = book_errata_note()
+    blocks = [{"type": "text", "text": voice + "\n\n" + FRACTION_OUTPUT + ("\n\n" + errata if errata else ""),
+               "cache_control": CACHE}]
     note = fraction_page_note(page)
     if note:
         blocks.append({"type": "text", "text": note})

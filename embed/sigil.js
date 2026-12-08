@@ -199,11 +199,43 @@
   function showAxn() {
     if (!session.axn) return;
     axnBar.innerHTML = 'This conversation is <code>' + esc(session.axn) + '</code>. Speak it to Sigil to return to it. ' +
-      '<button type="button">copy</button>';
+      '<button type="button">copy</button> · <button type="button" class="sgw-askb">ask the archive to respond</button>';
     axnBar.hidden = false;
     axnBar.querySelector('button').addEventListener('click', function () {
       try { navigator.clipboard.writeText(session.axn); this.textContent = 'copied'; } catch (e) {}
     });
+    axnBar.querySelector('.sgw-askb').addEventListener('click', askBox);
+  }
+
+  // THE ARCHIVE ANSWERS (MANUS, 2026-12-08). The witness may ask the archive to respond to this conversation:
+  // the answer is added to the conversation in the Book, and sent to an email if one is left. The note is
+  // public in the Book; the email is kept private, sealed apart, and never shown.
+  function askBox() {
+    if (log.querySelector('.sgw-ask')) return;
+    var box = el('div', 'sgw-consent sgw-ask',
+      '<p>The archive can answer this conversation later: a correction, a fuller answer, a reply. ' +
+      'The answer is added to this conversation in the Book.</p>' +
+      '<label>What should it look at? <small>(optional; shown in the Book)</small><textarea rows="2" style="width:100%"></textarea></label>' +
+      '<label>Email for the answer <small>(optional; kept private, never shown)</small><input type="email" style="width:100%"></label>' +
+      '<p><button type="button">Ask for a response</button> <button type="button">cancel</button></p>');
+    var bs = box.querySelectorAll('button');
+    bs[1].addEventListener('click', function () { box.remove(); });
+    bs[0].addEventListener('click', function () {
+      bs[0].disabled = true;
+      var pc = pageContext();
+      var payload = { session_id: session.session_id, started_at: session.started_at, mode: MODE, history: full,
+                      page: { url: pc.url, title: pc.title, axn: pc.axn }, consent: currentConsent(), axn: session.axn,
+                      response_request: { note: box.querySelector('textarea').value, email: box.querySelector('input').value } };
+      fetch(ORACLE + '/api/book', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { d.__ok = r.ok; return d; }); })
+        .then(function (d) {
+          if (!d.__ok) { bs[0].disabled = false; box.querySelector('p').textContent = d.detail || 'The request did not go through; try again.'; return; }
+          box.innerHTML = '<p>Asked. The answer will be added to this conversation in the Book' +
+            (d.url ? ': <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(session.axn) + '</a>' : '') + '.</p>';
+        })
+        .catch(function () { bs[0].disabled = false; });
+    });
+    log.appendChild(box); log.scrollTop = log.scrollHeight;
   }
   function when(iso) {
     try { return new Date(iso).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }); } catch (e) { return ''; }

@@ -296,6 +296,25 @@ def _clean_page(p):
     return {"url": url, "title": str(p.get("title") or "")[:200], "axn": str(p.get("axn") or "")[:80]}
 
 
+import re as _re
+EMAIL_RE = _re.compile(r"[^@\s]{1,80}@[^@\s]{1,120}\.[^@\s]{2,24}")
+REQUESTS_DIR = "book/requests"
+
+
+def store_request_email(axn: str, email: str) -> None:
+    """Seal a witness's email for a requested response (MANUS, 2026-12-08) at book/requests/AXN-XXXX.json,
+    with the same key as the withheld Book. Only the hex names the file; the address is in the ciphertext."""
+    filename = axn_to_filename(axn)
+    hexc = filename[4:8]
+    path = f"{REQUESTS_DIR}/{filename}"
+    env, sha = gh_get_file(path)
+    rec = (_wh_unseal(env) if env else None) or {"axn": axn, "emails": []}
+    if email not in rec["emails"]:
+        rec["emails"].append(email)
+    rec["updated_at"] = datetime.now(timezone.utc).isoformat()
+    gh_put_file(path, _wh_seal(rec, hexc), f"book: response request {hexc}, sealed [skip ci]", sha=sha)
+
+
 def join_history(old: list, new: list) -> list:
     """The recorded history followed by what the resend adds: the longest suffix of the recorded
     history that the resend begins with is the overlap. With no overlap the resend stands as sent."""
@@ -365,8 +384,20 @@ def upsert_conversation(axn: str, payload: dict, withheld: bool = False) -> dict
         "witness": payload.get("witness", "anonymous"),
         "pages": pages,
         "consent": (existing or {}).get("consent") or payload.get("consent"),
-        "schema_version": "v1.2",
+        "schema_version": "v1.3",
     }
+
+    # THE ARCHIVE ANSWERS (MANUS, 2026-12-08). A witness may ask the archive to respond to the
+    # conversation; the request (its date and any note the witness wrote for the Book) is carried on the
+    # record, and the archive's responses are added to the record afterwards by the operator
+    # (scripts/book_respond.py). Appends rebuild the record from the resend, so both are carried forward
+    # here. The witness's email, if given, is never in the record: it is sealed apart (book/requests/).
+    for k in ("response_requests", "responses"):
+        if (existing or {}).get(k):
+            content[k] = list(existing[k])
+    req = payload.get("response_request")
+    if req:
+        content["response_requests"] = content.get("response_requests", []) + [req]
 
     if existing and existing.get("session_id_hash") not in (None, payload["session_id_hash"]):
         # Another session's conversation lives here: never overwrite it.
@@ -428,7 +459,22 @@ def update_index(axn: str, content: dict) -> None:
         "page": (content.get("pages") or [{}])[-1].get("url"),
         "page_title": (content.get("pages") or [{}])[-1].get("title"),
         "pages": len(content.get("pages") or []),
+        "first_page": (content.get("pages") or [{}])[0].get("url"),
+        "first_page_title": (content.get("pages") or [{}])[0].get("title"),
     }
+    # THE ARCHIVE ANSWERS (MANUS, 2026-12-08): the card carries the request and the answer, so the
+    # operator sees a request on /book as it comes in.
+    reqs = content.get("response_requests") or []
+    resps = content.get("responses") or []
+    if reqs:
+        entry["response_requested"] = True
+        entry["response_requested_at"] = reqs[-1].get("at")
+        if reqs[-1].get("note"):
+            entry["response_note"] = str(reqs[-1]["note"])[:200]
+    if resps:
+        entry["responded"] = True
+        entry["responded_at"] = resps[-1].get("date")
+        entry["responses"] = len(resps)
 
     if axn_to_filename(axn)[4:8] in WITHHELD_HEX:
         entry["withheld"] = True
@@ -580,6 +626,27 @@ class handler(BaseHTTPRequestHandler):
             if withheld and not _wh_available():
                 return self._send_json(403, {"error": "withheld",
                                              "detail": "This conversation is withheld from the public Book by the operator."})
+            # THE ARCHIVE ANSWERS (MANUS, 2026-12-08): a request for a response. The note the witness writes is
+            # public on the record; the email is sealed apart at book/requests/ and never enters the Book.
+            rr = body.get("response_request")
+            rr_status = None
+            if isinstance(rr, dict):
+                note = str(rr.get("note") or "").strip()[:1000]
+                email = str(rr.get("email") or "").strip()[:200]
+                if email and not EMAIL_RE.fullmatch(email):
+                    return self._send_json(400, {"error": "invalid_email",
+                                                 "detail": "That does not look like an email address."})
+                kept = False
+                if email:
+                    if _wh_available():
+                        store_request_email(axn, email)
+                        kept = True
+                    else:
+                        rr_status = "requested; the email could not be kept, so the answer will be on the Book only"
+                payload["response_request"] = {"at": datetime.now(timezone.utc).isoformat(), "note": note,
+                                               "email_on_file": kept}
+                rr_status = rr_status or ("requested; the answer will be on the Book" +
+                                          (" and sent to the email given" if kept else ""))
             try:
                 committed = upsert_conversation(axn, payload, withheld=withheld)
                 update_index(axn, committed)
@@ -592,13 +659,19 @@ class handler(BaseHTTPRequestHandler):
                 })
 
             if withheld:
-                return self._send_json(200, {"axn": axn, "status": "withheld",
-                                             "detail": "Kept as the Oracle's memory; not in the public Book."})
-            self._send_json(200, {
+                out = {"axn": axn, "status": "withheld",
+                       "detail": "Kept as the Oracle's memory; not in the public Book."}
+                if rr_status:
+                    out["response_request"] = rr_status
+                return self._send_json(200, out)
+            out = {
                 "axn": axn,
                 "url": f"https://www.alexanarch.org/book/{axn_to_filename(axn)[:-5]}/",
                 "status": "appended",
-            })
+            }
+            if rr_status:
+                out["response_request"] = rr_status
+            self._send_json(200, out)
 
         except json.JSONDecodeError:
             self._send_json(400, {"error": "invalid_json"})

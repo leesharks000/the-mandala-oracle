@@ -636,7 +636,57 @@ async function bookAppend(currentHistory) {
   const data = await res.json();
   if (data.axn && !sessionState.axn) {
     sessionState.axn = data.axn;
+    showAskArchive();
   }
+}
+
+// THE ARCHIVE ANSWERS (MANUS, 2026-12-08). The witness may ask the archive to respond to this conversation:
+// the answer is added to the conversation in the Book, and sent to an email if one is left. The note is public
+// in the Book; the email is kept private, sealed apart (book/requests/), and never shown.
+function showAskArchive() {
+  if (!statusEl || document.getElementById('ask-archive')) return;
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.id = 'ask-archive';
+  b.textContent = 'ask the archive to respond';
+  b.style.cssText = 'font:inherit;font-size:.85em;background:none;border:0;color:inherit;opacity:.8;text-decoration:underline;cursor:pointer;margin-left:.8em;padding:0';
+  b.onclick = askArchiveBox;
+  statusEl.insertAdjacentElement('afterend', b);
+}
+
+function askArchiveBox() {
+  if (messagesEl.querySelector('.ask-archive-card')) return;
+  const box = document.createElement('div');
+  box.className = 'message consent-card ask-archive-card';
+  box.innerHTML =
+    '<p>The archive can answer this conversation later: a correction, a fuller answer, a reply. ' +
+    'The answer is added to this conversation in the Book.</p>' +
+    '<label style="display:block;margin:6px 0">What should it look at? <small>(optional; shown in the Book)</small><textarea rows="2" style="width:100%"></textarea></label>' +
+    '<label style="display:block;margin:6px 0">Email for the answer <small>(optional; kept private, never shown)</small><input type="email" style="width:100%"></label>' +
+    '<p><button type="button">Ask for a response</button> <button type="button">cancel</button></p>';
+  const [go, cancel] = box.querySelectorAll('button');
+  cancel.onclick = () => box.remove();
+  go.onclick = async () => {
+    go.disabled = true;
+    const payload = {
+      session_id: sessionState.session_id,
+      started_at: sessionState.started_at,
+      mode,
+      history,
+      page: { url: location.href.split('#')[0], title: document.title || '', axn: '' },
+      axn: sessionState.axn,
+      response_request: { note: box.querySelector('textarea').value, email: box.querySelector('input').value },
+    };
+    try {
+      const res = await fetch('/api/book', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) { go.disabled = false; box.querySelector('p').textContent = d.detail || 'The request did not go through; try again.'; return; }
+      box.innerHTML = '<p>Asked. The answer will be added to this conversation in the Book' +
+        (d.url ? `: <a href="${d.url}" target="_blank" rel="noopener">${sessionState.axn}</a>` : '') + '.</p>';
+    } catch { go.disabled = false; }
+  };
+  messagesEl.appendChild(box);
+  messagesEl.scrollTop = messagesEl.scrollHeight;
 }
 
 // ─────────────────────────────────────────────────────────────────────────
