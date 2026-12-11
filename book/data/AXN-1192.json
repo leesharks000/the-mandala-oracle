@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:1192.CONVERSATION.🌓🌟⚡💎🌒🌟",
+  "session_id_hash": "e287bc11a1b9ff8e",
+  "started_at": "2026-12-11T11:05:47.654Z",
+  "last_updated": "2026-12-11T11:06:59.201108+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "Magic",
+      "page": {
+        "url": "https://www.alexanarch.org/captures/",
+        "title": "AI Overview Capture Registry (EA-WG-CAPTURES-01) — canonical record — Alexanarch",
+        "axn": ""
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/captures/",
+      "title": "AI Overview Capture Registry (EA-WG-CAPTURES-01) — canonical record — Alexanarch",
+      "axn": "",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-11T11:04:05.995Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
