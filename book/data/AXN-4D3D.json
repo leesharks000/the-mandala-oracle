@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:4D3D.CONVERSATION.🌓🌋☀️☀️🌪️🌒",
+  "session_id_hash": "4172eff70135d2d3",
+  "started_at": "2026-12-11T11:03:45.474Z",
+  "last_updated": "2026-12-11T11:04:08.053120+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "Ethiopian Orthodox Tewahed",
+      "page": {
+        "url": "https://www.alexanarch.org/search/",
+        "title": "Search — Alexanarch",
+        "axn": ""
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/search/",
+      "title": "Search — Alexanarch",
+      "axn": "",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-11T11:04:05.995Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
