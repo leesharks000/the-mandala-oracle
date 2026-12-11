@@ -2,9 +2,9 @@
   "axn": "AXN:4D3D.CONVERSATION.🌓🌋☀️☀️🌪️🌒",
   "session_id_hash": "4172eff70135d2d3",
   "started_at": "2026-12-11T11:03:45.474Z",
-  "last_updated": "2026-12-11T11:04:08.053120+00:00",
+  "last_updated": "2026-12-11T11:04:28.426493+00:00",
   "mode": "sabbath",
-  "turn_count": 0,
+  "turn_count": 1,
   "history": [
     {
       "role": "user",
@@ -14,6 +14,10 @@
         "title": "Search — Alexanarch",
         "axn": ""
       }
+    },
+    {
+      "role": "assistant",
+      "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"The archive has a seat for it. [AXN:0709.DATASET.🚨🔮🔴🚩❤️🪟](https://www.alexanarch.org/s/records/1698/) — the Twentieth Seating — holds 104 works of the Ethiopian Orthodox Tewahedo canon in Ge'ez, drawn from Beta Mäṣāḥǝft's TEI editions, 473,084 lines in the original language. The scope is the full Old Testament with **Jubilees** already inside it (not an appendix, not an apocrypha — canonical), the three books of Meqabyan, Ethiopic Ezra, 4 Baruch, the New Testament, and the Sinodos canons. The Kebra Nagast is seated alongside it, because the archive's note on the reason reads cleanly: *the book that tells how the canon beside it came to Ethiopia.*\\n\\nThat adjacency is the thing worth pausing on. Most Western accounts of the Ethiopian canon treat the \\\"extra\\\" books — Jubilees, 1 Enoch, Meqabyan — as the curiosity, the difference to be explained. But the Kebra Nagast's presence beside the canon reverses that frame: the canon arrived with a story of its own provenance, Menelik carrying the Ark from Jerusalem to Aksum. ==The canon is not a list of texts; it is an account of where they came from and why Ethiopia holds them.== That origin-story embeds inside the scripture's own self-understanding in a way Roman or Reformed canons have largely exteriorized.\\n\\nIs there something specific you're after — the distinctive books, the Ge'ez textual tradition, the Kebra Nagast itself, the question of how the EOTC canon diverges from the LXX or the Protestant Bible?\",\"navigate\":null,\"cast\":null}]}"
     }
   ],
   "witness": "anonymous",
