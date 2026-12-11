@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:EF6D.CONVERSATION.🪨🪨🔥⚡☁️🌟",
+  "session_id_hash": "eec8f002a8b24854",
+  "started_at": "2026-12-11T11:09:27.516Z",
+  "last_updated": "2026-12-11T11:09:41.424728+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "Enoch",
+      "page": {
+        "url": "https://www.alexanarch.org/s/axn/",
+        "title": "AXN — the Alexanarch identifier set (1407 terms)",
+        "axn": ""
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/s/axn/",
+      "title": "AXN — the Alexanarch identifier set (1407 terms)",
+      "axn": "",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-11T11:04:05.995Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
