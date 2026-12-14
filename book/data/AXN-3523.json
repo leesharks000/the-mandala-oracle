@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:3523.CONVERSATION.🔥💫🔥🌘🌈🧊",
+  "session_id_hash": "8b426af940416b4b",
+  "started_at": "2026-12-14T03:00:03.707Z",
+  "last_updated": "2026-12-14T03:00:12.278263+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "what is Testament?",
+      "page": {
+        "url": "https://www.alexanarch.org/s/records/1848/",
+        "title": "Testament — Alexanarch",
+        "axn": "AXN:0E1F"
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/s/records/1848/",
+      "title": "Testament — Alexanarch",
+      "axn": "AXN:0E1F",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-10-28T00:08:45.792Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
