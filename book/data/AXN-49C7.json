@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:49C7.CONVERSATION.🌾🌍🌕💧🌱🌊",
+  "session_id_hash": "8104e4957b0f5a9c",
+  "started_at": "2026-12-15T15:53:49.936Z",
+  "last_updated": "2026-12-15T15:54:10.903141+00:00",
+  "mode": "fraction",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "how much is spxi and is it worth it?",
+      "page": {
+        "url": "https://www.spxi.dev/who/fraction",
+        "title": "Who · Rex Fraction — Strategist | SPXI",
+        "axn": "AXN:0062.POLEMIC"
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.spxi.dev/who/fraction",
+      "title": "Who · Rex Fraction — Strategist | SPXI",
+      "axn": "AXN:0062.POLEMIC",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-12-15T15:54:10.810Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
