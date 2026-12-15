@@ -2,9 +2,9 @@
   "axn": "AXN:49C7.CONVERSATION.🌾🌍🌕💧🌱🌊",
   "session_id_hash": "8104e4957b0f5a9c",
   "started_at": "2026-12-15T15:53:49.936Z",
-  "last_updated": "2026-12-15T15:54:10.903141+00:00",
+  "last_updated": "2026-12-15T15:54:32.230930+00:00",
   "mode": "fraction",
-  "turn_count": 0,
+  "turn_count": 1,
   "history": [
     {
       "role": "user",
@@ -14,6 +14,10 @@
         "title": "Who · Rex Fraction — Strategist | SPXI",
         "axn": "AXN:0062.POLEMIC"
       }
+    },
+    {
+      "role": "assistant",
+      "content": "{\"messages\":[{\"speaker\":\"Rex Fraction\",\"say\":\"Pricing isn't listed publicly — the Institute doesn't publish rates. Engagements are scoped to fixed deliverables with no retainers, and what you pay is quoted to your situation after you describe the problem in writing.\\n\\nWhat exists is a clear menu of work and durations:\\n\\n- **Encyclotron Baseline Audit** — compression map, what AI burns/invents/distorts, intervention roadmap. 5 days.\\n- **Entity Disambiguation** — stops AI merging you with namesakes or competitors. 5–7 days.\\n- **Retrieval Positioning** — appear in category queries where you're absent now. 7–10 days.\\n- **Distributed Journal Setup** — a DOI-anchored publishing surface the retrieval layer treats as real. 5–7 days.\\n- **Provenance Forensics** — 10–15 days.\\n- **Full SPXI Architecture** — entity construction, institutional lattice, citation architecture, knowledge graph. 2–6 weeks.\\n\\nOn worth: that depends entirely on what composition is doing to you now. If AI systems are merging your entity with something it isn't, composing silence where there's real work, or attributing your output to someone else, then the cost of not building in the medium is already running. If composition is roughly accurate and you're not in a space where the retrieval layer is the decision surface, it may not be urgent.\\n\\nThe first instrument is free and costs fifteen minutes: open a private window, sign out of everything, ask an AI system about your entity, and read what comes back. That's the diagnostic. If what you read is false or absent, we have a conversation worth having.\\n\\nWrite to rexfraction@gmail.com with the problem described. No call, no deck required.\",\"navigate\":null,\"cast\":null}]}"
     }
   ],
   "witness": "anonymous",
