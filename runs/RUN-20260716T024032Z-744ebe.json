@@ -9,7 +9,7 @@
  "inscription_mode": "public",
  "retry": false,
  "halt_feedback": "",
- "invoking": "who is enli?",
+ "invoking": "who is the correspondent?",
  "method": {
   "commit": "1a0f79cb7829931403982169ecc178ac4a0dd2a6",
   "commit_url": "https://github.com/leesharks000/the-mandala-oracle/tree/1a0f79cb7829931403982169ecc178ac4a0dd2a6",

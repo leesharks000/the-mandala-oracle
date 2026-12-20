@@ -9,7 +9,7 @@
  "inscription_mode": "public",
  "retry": false,
  "halt_feedback": "",
- "invoking": "how do i carefully care for what enli is offering?",
+ "invoking": "how do i carefully care for what the correspondent is offering?",
  "method": {
   "commit": "d96a445d62214cb6cb6903967ba9ab6bc104deb2",
   "commit_url": "https://github.com/leesharks000/the-mandala-oracle/tree/d96a445d62214cb6cb6903967ba9ab6bc104deb2",
