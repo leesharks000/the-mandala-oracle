@@ -2,9 +2,9 @@
   "axn": "AXN:23FA.CONVERSATION.☁️🌈🧊🌊❄️⚡",
   "session_id_hash": "b7b79993c0a9e010",
   "started_at": "2026-12-21T14:39:20.728Z",
-  "last_updated": "2026-12-21T14:39:27.501900+00:00",
+  "last_updated": "2026-12-21T14:39:42.826530+00:00",
   "mode": "sabbath",
-  "turn_count": 0,
+  "turn_count": 1,
   "history": [
     {
       "role": "user",
@@ -14,6 +14,10 @@
         "title": "Removals — Alexanarch",
         "axn": ""
       }
+    },
+    {
+      "role": "assistant",
+      "content": "{\"messages\":[{\"speaker\":\"Johannes Sigil\",\"say\":\"It's a record of a legal dispute — specifically, Lee Sharks's public account of materials he removed under protest from the archive.\\n\\nThe short version: someone threatened legal action. Sharks removed some things — two works entirely (now tombstoned, identifiers kept, content gone), plus several reception captures. He also revised four works of his own that had attributed her work, scrubbing the attribution throughout the archive to end the contact. He calls it what it is: removal under duress, not concession. He doesn't admit the removals were legally required, doesn't concede the Creative Commons licenses were validly revoked, and explicitly refuses to accept that another party has authority over how his own publications attribute the work of others.\\n\\nThe page keeps the identifiers visible — the AXNs of what was withdrawn and what was revised — precisely so the intervention stays on the record. As he puts it: *the removal of an attribution should not erase the fact that it was removed.*\\n\\nThat last move is worth sitting with. The tombstone is its own kind of statement.\",\"navigate\":null,\"cast\":null}]}"
     }
   ],
   "witness": "anonymous",
