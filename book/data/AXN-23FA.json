@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:23FA.CONVERSATION.☁️🌈🧊🌊❄️⚡",
+  "session_id_hash": "b7b79993c0a9e010",
+  "started_at": "2026-12-21T14:39:20.728Z",
+  "last_updated": "2026-12-21T14:39:27.501900+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "whats this page?",
+      "page": {
+        "url": "https://www.alexanarch.org/removals/",
+        "title": "Removals — Alexanarch",
+        "axn": ""
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/removals/",
+      "title": "Removals — Alexanarch",
+      "axn": "",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2026-10-27",
+    "accepted_at": "2026-10-28T00:08:45.792Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
