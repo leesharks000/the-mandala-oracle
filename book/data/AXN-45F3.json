@@ -1,0 +1,35 @@
+{
+  "axn": "AXN:45F3.CONVERSATION.🪨🌪️🌿🪨🔥🌾",
+  "session_id_hash": "29f85ea1aabceb4f",
+  "started_at": "2027-01-02T10:28:49.868Z",
+  "last_updated": "2027-01-02T10:30:52.992549+00:00",
+  "mode": "sabbath",
+  "turn_count": 0,
+  "history": [
+    {
+      "role": "user",
+      "content": "Is talos morrow intentionally a younger version of my dad with a big bushy beard? Or is my dad just a bald beardy white man archetype and that is just a coincidence",
+      "page": {
+        "url": "https://www.alexanarch.org/s/records/1896/",
+        "title": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05) — Alexanarch",
+        "axn": "AXN:0FCC"
+      }
+    }
+  ],
+  "witness": "anonymous",
+  "pages": [
+    {
+      "url": "https://www.alexanarch.org/s/records/1896/",
+      "title": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05) — Alexanarch",
+      "axn": "AXN:0FCC",
+      "first_turn": 1,
+      "last_turn": 1
+    }
+  ],
+  "consent": {
+    "terms": "2027-01-01",
+    "accepted_at": "2027-01-02T10:30:51.952Z",
+    "book": true
+  },
+  "schema_version": "v1.3"
+}
