@@ -67,7 +67,7 @@ GITHUB_TOKEN_ENV = "GITHUB_BOOK_TOKEN"
 BOOK_DIR = "book/data"
 BOOK_INDEX_PATH = "book/index.json"
 BOOK_FAMILY = "CONVERSATION"  # Family designation for Book AXNs
-TERMS_VERSION = "2026-10-27"  # the terms at /terms/; must match api/sigil.py
+TERMS_VERSION = "2027-01-01"  # the terms at /terms/; must match api/sigil.py
 
 
 class BookCredentialsInvalid(RuntimeError):

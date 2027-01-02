@@ -19,7 +19,7 @@
 // CONSENT (MANUS, 2026-10-27): "access to the service requires consent to building /book. that is the whole idea: it
 // is an anonymous public book constructed by participants." Every request to the Oracle's own endpoints carries the
 // witness's acceptance of the current terms; the server answers nothing without it.
-const TERMS = '2026-10-27';
+const TERMS = '2027-01-01';
 const CONSENT_KEY = 'oracle.consent.v1';
 function currentConsent() {
   try { const c = JSON.parse(localStorage.getItem(CONSENT_KEY) || 'null'); if (c && c.terms === TERMS) return c; } catch {}

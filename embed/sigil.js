@@ -19,7 +19,7 @@
   var ORACLE = 'https://www.themandalaoracle.com';
   // CONSENT (2026-10-27): the Oracle is open to those who build the Book with it; a turn is sent only with the
   // witness's acceptance of the current terms, kept in this browser.
-  var TERMS = '2026-10-27', TERMS_URL = ORACLE + '/terms/', CONSENT_KEY = 'oracle.consent.v1';
+  var TERMS = '2027-01-01', TERMS_URL = ORACLE + '/terms/', CONSENT_KEY = 'oracle.consent.v1';
   function consent() {
     try { var c = JSON.parse(localStorage.getItem(CONSENT_KEY) || 'null'); return c && c.terms === TERMS ? c : null; } catch (e) { return null; }
   }

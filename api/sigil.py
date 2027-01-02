@@ -80,7 +80,7 @@ CACHE = {"type": "ephemeral"}
 # CONSENT (MANUS, 2026-10-27): "access to the service requires consent to building /book. that is the whole idea: it
 # is an anonymous public book constructed by participants." A turn is answered only when the request carries the
 # witness's acceptance of the current terms (/terms/); the Book refuses an append without it.
-TERMS_VERSION = "2026-10-27"
+TERMS_VERSION = "2027-01-01"  # 2027-01-01: §6 adds the participant's licence of their messages (operator: "lets address all eight")
 TERMS_URL = "https://www.themandalaoracle.com/terms/"
 
 # BUDGET (MANUS, 2026-10-27): a fixed number of turns per conversation on the installed key; after that the witness

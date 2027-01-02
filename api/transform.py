@@ -4675,7 +4675,7 @@ class handler(BaseHTTPRequestHandler):
 
         # CONSENT (MANUS, 2026-10-27): access to the Oracle requires consent to building the Book (terms at /terms/).
         _c = body.get("consent") if isinstance(body.get("consent"), dict) else {}
-        if not (_c.get("terms") == "2026-10-27" and _c.get("accepted_at") and _c.get("book") is True):
+        if not (_c.get("terms") == "2027-01-01" and _c.get("accepted_at") and _c.get("book") is True):
             return self._json(403, {"error": "consent required: the Oracle is open to those who build the Book with it. "
                                              "Read the terms at /terms/ and give your consent.", "consent_required": True})
 
